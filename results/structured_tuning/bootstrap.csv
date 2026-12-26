@@ -1,0 +1,9 @@
+language,items,tuned_jev,best_llm,best_llm_name,margin,low,high
+English,870,70.62,73.3,claude ZS,-2.68,-5.72,0.28
+German,870,79.87,77.2,claude FS,2.67,-0.05,5.29
+French,870,65.51,66.3,mistral FS,-0.79,-3.98,2.3
+Albanian,2148,73.54,70.2,gpt-4o FS,3.34,1.24,5.37
+Bosnian,782,68.74,64.4,claude FS,4.34,1.06,7.49
+Croatian,2790,64.27,63.5,mistral FS,0.77,-1.06,2.57
+Serbian,2272,56.79,59.1,gpt-4o FS,-2.31,-4.39,-0.26
+Czech,1950,81.98,80.0,gpt-4o ZS,1.98,0.21,3.69
